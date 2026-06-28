@@ -11,7 +11,7 @@ import {
 
 refs.formEl.addEventListener('submit', event => {
   event.preventDefault();
-  const userInput = event.currentTarget.elements['search-text'].value;
+  const userInput = event.currentTarget.elements['search-text'].value.trim();
   if (userInput === '') {
     iziToast.error({
       message: 'error',
