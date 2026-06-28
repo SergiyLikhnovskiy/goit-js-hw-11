@@ -2,6 +2,7 @@ import axios from 'axios';
 
 const MY_API_KEY = '56458630-d01f51161f93b41d033a282d5';
 const BASE_URL = 'https://pixabay.com/api/';
+axios.defaults.baseURL = BASE_URL;
 
 export function getImagesByQuery(query) {
   const params = {
